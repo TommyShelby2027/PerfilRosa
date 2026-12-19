@@ -6,15 +6,15 @@
     <title>xatSpace - Name</title>
     <style>
 :root {
-    --accent: #83c9b5;
-    --accent-strong: #b5e6d7;
-    --accent-soft: rgba(131, 201, 181, .13);
-    --bg: #080f12;
-    --panel: rgba(15, 27, 29, .94);
-    --panel-2: #142326;
+    --accent: #e879b5;
+    --accent-strong: #f6b6d8;
+    --accent-soft: rgba(232, 121, 181, .14);
+    --bg: #100911;
+    --panel: rgba(31, 18, 28, .95);
+    --panel-2: #281522;
     --text: #f1f5f2;
     --muted: #9aaba6;
-    --line: rgba(181, 230, 215, .17);
+    --line: rgba(246, 182, 216, .18);
     --glow: 0 18px 60px rgba(0, 0, 0, .35);
 }
 * { box-sizing: border-box; -webkit-user-select: none; -ms-user-select: none; user-select: none; }
@@ -31,13 +31,13 @@ button, input { font: inherit; }
 #stars-bg {
     position: fixed; inset: 0; z-index: 0; pointer-events: none;
     background:
-      radial-gradient(ellipse at 15% 15%, rgba(60, 120, 106, .18), transparent 38%),
-      radial-gradient(ellipse at 85% 80%, rgba(80, 105, 91, .12), transparent 36%),
-      linear-gradient(145deg, #0b1719, #070c10 58%, #10191a);
+      radial-gradient(ellipse at 15% 15%, rgba(130, 48, 92, .20), transparent 38%),
+      radial-gradient(ellipse at 85% 80%, rgba(105, 54, 82, .14), transparent 36%),
+      linear-gradient(145deg, #180d16, #070c10 58%, #21101d);
 }
 .stars {
     position: absolute; inset: 0;
-    background-image: radial-gradient(rgba(220,245,235,.6) .7px, transparent .9px);
+    background-image: radial-gradient(rgba(255,220,239,.62) .7px, transparent .9px);
     background-size: 76px 76px;
     opacity: .22;
     animation: moveStars 100s linear infinite;
@@ -53,7 +53,7 @@ button, input { font: inherit; }
 }
 @keyframes moveStars { from { background-position: 0 0; } to { background-position: 800px 800px; } }
 .animated-gradient {
-    background: linear-gradient(110deg, #f2f5ef 4%, #9ed9c7 48%, #d7c9a8 92%);
+    background: linear-gradient(110deg, #fff2f8 4%, #f0a2ca 48%, #e8c0d2 92%);
     background-size: 180% auto;
     -webkit-background-clip: text;
     background-clip: text;
@@ -66,21 +66,21 @@ button, input { font: inherit; }
     border-radius: 50%; pointer-events: none; z-index: 99999;
     transform: translate(-50%, -50%);
     background: var(--accent-strong);
-    box-shadow: 0 0 8px var(--accent), 0 0 16px rgba(131,201,181,.6);
+    box-shadow: 0 0 8px var(--accent), 0 0 16px rgba(232,121,181,.62);
     opacity: .8;
     transition: width .25s ease-out, height .25s ease-out, opacity .25s ease-out;
 }
 #copy-toast {
     display: none; position: fixed; top: 24px; left: 50%; transform: translateX(-50%);
     padding: 13px 22px; border: 1px solid var(--accent);
-    border-radius: 12px; background: #172b2a; color: var(--accent-strong);
+    border-radius: 12px; background: #2b1424; color: var(--accent-strong);
     z-index: 10000; font-size: 11px; font-weight: 800; letter-spacing: .13em;
     box-shadow: var(--glow); text-transform: uppercase;
 }
 #alert-box {
     display: none; position: fixed; top: 22px; left: 50%; transform: translateX(-50%);
     padding: 12px 22px; border: 1px solid var(--accent);
-    border-radius: 12px; background: #172b2a; color: var(--text);
+    border-radius: 12px; background: #2b1424; color: var(--text);
     z-index: 5000; font-size: 11px; font-weight: 800; box-shadow: var(--glow);
 }
 #entry-page {
@@ -88,13 +88,13 @@ button, input { font: inherit; }
     display: flex; flex-direction: column; justify-content: center; align-items: center;
     overflow: hidden; padding: 28px;
     background:
-      radial-gradient(ellipse at 50% 42%, rgba(48, 93, 81, .28), transparent 42%),
-      linear-gradient(145deg, #0b1719, #070c10 65%, #14201e);
+      radial-gradient(ellipse at 50% 42%, rgba(117, 42, 83, .30), transparent 42%),
+      linear-gradient(145deg, #180d16, #070c10 65%, #25121f);
     transition: opacity .8s ease, visibility .8s;
 }
 #entry-page::before, #entry-page::after {
     content: ""; position: absolute; width: min(68vw, 680px); aspect-ratio: 1;
-    border: 1px solid rgba(181,230,215,.09); border-radius: 50%;
+    border: 1px solid rgba(246,182,216,.11); border-radius: 50%;
     pointer-events: none;
 }
 #entry-page::before { transform: scale(.72); }
@@ -109,14 +109,14 @@ button, input { font: inherit; }
 }
 .btn-enter {
     position: relative; z-index: 101; min-width: 190px; padding: 17px 34px;
-    border: 1px solid rgba(207,239,226,.7); border-radius: 999px;
-    background: var(--accent); color: #0b1715;
+    border: 1px solid rgba(255,205,230,.76); border-radius: 999px;
+    background: var(--accent); color: #1b0b16;
     font-size: 11px; font-weight: 900; letter-spacing: .2em;
     text-transform: uppercase; cursor: pointer;
-    box-shadow: 0 10px 35px rgba(91,166,143,.2);
+    box-shadow: 0 10px 35px rgba(191,86,143,.22);
     transition: transform .25s, background .25s, box-shadow .25s;
 }
-.btn-enter:hover { transform: translateY(-3px); background: #b4e5d4; box-shadow: 0 15px 42px rgba(91,166,143,.3); }
+.btn-enter:hover { transform: translateY(-3px); background: #f5b5d5; box-shadow: 0 15px 42px rgba(191,86,143,.32); }
 .btn-enter:active { transform: scale(.97); }
 #main-interface {
     position: relative; z-index: 10;
@@ -129,7 +129,7 @@ button, input { font: inherit; }
     position: relative; flex: 0 0 340px; align-self: flex-start;
     padding: 30px 26px 24px; overflow: hidden;
     border: 1px solid var(--line); border-radius: 25px;
-    background: linear-gradient(155deg, rgba(22,40,40,.97), rgba(10,20,23,.97));
+    background: linear-gradient(155deg, rgba(43,24,38,.97), rgba(25,14,22,.97));
     box-shadow: var(--glow); text-align: center; backdrop-filter: blur(18px);
 }
 #profile-card::before {
@@ -143,7 +143,7 @@ button, input { font: inherit; }
 }
 .profile-img {
     display: block; width: 132px; height: 132px; object-fit: cover;
-    margin: 0 auto 24px; border: 4px solid rgba(131,201,181,.75);
+    margin: 0 auto 24px; border: 4px solid rgba(232,121,181,.78);
     border-radius: 35px; box-shadow: 0 12px 35px rgba(0,0,0,.3);
 }
 .menu-btn {
@@ -156,7 +156,7 @@ button, input { font: inherit; }
     transition: border-color .2s, background .2s, transform .2s, color .2s;
 }
 .menu-btn:hover, .menu-btn.active {
-    border-color: rgba(131,201,181,.7); background: var(--accent-soft);
+    border-color: rgba(232,121,181,.72); background: var(--accent-soft);
     color: var(--accent-strong); transform: translateY(-1px);
 }
 .player-container {
@@ -177,7 +177,7 @@ button, input { font: inherit; }
     cursor: pointer; transition: .2s;
 }
 .player-btn:hover { border-color: var(--accent); color: var(--accent-strong); background: var(--accent-soft); }
-#play-btn { width: 48px !important; height: 48px !important; border-color: var(--accent); background: var(--accent); color: #0b1715; font-size: 15px; }
+#play-btn { width: 48px !important; height: 48px !important; border-color: var(--accent); background: var(--accent); color: #1b0b16; font-size: 15px; }
 .player-container input[type="range"] { accent-color: var(--accent); }
 #profile-card > div:last-child {
     margin-top: 20px !important; color: var(--muted) !important;
@@ -188,7 +188,7 @@ button, input { font: inherit; }
     flex: 0 1 0; width: 0; min-width: 0; overflow: hidden;
     align-self: stretch; opacity: 0; padding: 0;
     border: 1px solid transparent; border-radius: 25px;
-    background: linear-gradient(155deg, rgba(22,40,40,.97), rgba(10,20,23,.97));
+    background: linear-gradient(155deg, rgba(43,24,38,.97), rgba(25,14,22,.97));
     box-shadow: none; backdrop-filter: blur(18px);
     transition: flex-basis .45s ease, opacity .35s ease, padding .35s ease, border-color .35s ease;
 }
@@ -229,7 +229,7 @@ button, input { font: inherit; }
 #photo-modal {
     display: none; position: fixed; inset: 0; z-index: 1000;
     align-items: center; justify-content: center; padding: 24px;
-    background: rgba(2,8,9,.92); cursor: pointer; backdrop-filter: blur(12px);
+    background: rgba(15,7,13,.93); cursor: pointer; backdrop-filter: blur(12px);
 }
 #photo-modal img {
     max-width: min(850px, 90vw); max-height: 86vh;
@@ -239,7 +239,7 @@ button, input { font: inherit; }
 #side-panel > .menu-btn { margin-top: 22px !important; }
 ::-webkit-scrollbar { width: 7px; height: 7px; }
 ::-webkit-scrollbar-track { background: rgba(255,255,255,.025); border-radius: 8px; }
-::-webkit-scrollbar-thumb { background: #477b6d; border-radius: 8px; }
+::-webkit-scrollbar-thumb { background: #a94d7d; border-radius: 8px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
 @media (max-width: 820px) {
     #main-interface { width: min(560px, calc(100% - 30px)); padding: 28px 0 42px; flex-direction: column; align-items: stretch; }
@@ -325,7 +325,7 @@ button, input { font: inherit; }
 
         <div id="xat-content" class="panel-content">
             <h2 class="animated-gradient" style="text-align:center;">Xat Comunidade</h2>
-            <a href="https://xat.com/tuga" target="_blank" class="menu-btn" style="text-decoration:none; display: block; text-align: center;">Xat Tuga</a>
+            <a href="https://xat.com/Ayuda" target="_blank" class="menu-btn" style="text-decoration:none; display: block; text-align: center;">Xat Ayuda</a>
             <a href="https://xat.com/trade" target="_blank" class="menu-btn" style="text-decoration:none; display: block; text-align: center;">Xat Trade</a>
             <a href="https://xat.com/ajuda" target="_blank" class="menu-btn" style="text-decoration:none; display: block; text-align: center;">Xat Ajuda</a>
         </div>
@@ -341,9 +341,30 @@ button, input { font: inherit; }
 
 <script>
       const playlist = [
-            { name: "Eminem - You dont know", url: "https://www.dropbox.com/scl/fi/4y0lc0fi24e9yavn17psv/Eminem-you-dont-know.mp3.mp3?rlkey=zicb6spgqe3pv0gqnz3xc24zo&st=wy1w0icm&raw=1" },
-            { name: "The Sound of Silence – Rising to the Night", url: "https://www.dropbox.com/scl/fi/2y9zhx5zjsdxg3zljc2f9/sound-of-silence.mp3.mp3?rlkey=88zg0td3loy40uxmcm9rnk1jt&st=qty8093e&raw=1" },
-            { name: "Desireless - Voyage Voyage", url: "https://www.dropbox.com/scl/fi/2y9zhx5zjsdxg3zljc2f9/sound-of-silence.mp3.mp3?rlkey=88zg0td3loy40uxmcm9rnk1jt&st=0yenl8sh&raw=1" }
+            {
+                name: "Allegra & Tiesto - Round & Round (Tiesto Remix)",
+                url: "https://www.dropbox.com/scl/fi/9quesd7ufvjh9mgfp2t0p/Allegra-Ti-sto-Round-Round-Ti-sto-Remix.mp3?rlkey=vwrx5rd6nogn40wyhaoh7umyt&st=2ldonj76&raw=1"
+            },
+            {
+                name: "Alec Benjamin - Let Me Down Slowly (Lyrics)",
+                url: "https://www.dropbox.com/scl/fi/i8o2fe3khwzxyxngndoac/Alec-Benjamin-Let-Me-Down-Slowly-Lyrics.mp3?rlkey=hi4qo6jd1zqqxxnfcneeleppf&st=2ldonj76&raw=1"
+            },
+            {
+                name: "Avicii - Hey Brother",
+                url: "https://www.dropbox.com/scl/fi/dztnnylbu31utfdlhc1ls/Avicii-Hey-Brother.mp3?rlkey=iwmjwals7ppqnbywl9xqolswa&st=2ldonj76&raw=1"
+            },
+            {
+                name: "The Sound of Silence – Rising to the Night",
+                url: "https://dl.dropboxusercontent.com/scl/fi/2y9zhx5zjsdxg3zljc2f9/sound-of-silence.mp3?rlkey=88zg0td3loy40uxmcm9rnk1jt&raw=1"
+            },
+            {
+                name: "Avicii - Without You (Sound Rush Hardstyle Bootleg",
+                url: "https://www.dropbox.com/scl/fi/aegixxxxvyy4io0nbkky4/Avicii-Without-You-Sound-Rush-Hardstyle-Bootleg-MP3_128K.mp3?rlkey=cdz4nel7sd6yei8r3b4nm8r58&st=2ldonj76&raw=1"
+            },
+            {
+                name: "Billie Eilish - Bad Guy (Tiesto Remix)",
+                url: "https://www.dropbox.com/scl/fi/5egzcbhoow3h4u0csxp5s/Billie-Eilish-Bad-Guy-Ti-sto-Remix.mp3?rlkey=2p7vsfo6lv8oxmis7iv1nih2f&st=2ldonj76&raw=1"
+            }
         ];
 
     let currentTrack = 0;
