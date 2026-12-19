@@ -515,6 +515,34 @@ button, input { font: inherit; }
         };
         return `#${f(0)}${f(8)}${f(4)}`.toUpperCase();
     }
+
+    // Bloqueia atalhos comuns para abrir o código-fonte ou ferramentas do navegador.
+    document.addEventListener('keydown', function(e) {
+        const key = (e.key || '').toLowerCase();
+        const ctrlOrCmd = e.ctrlKey || e.metaKey;
+        const blocked =
+            (ctrlOrCmd && key === 'u') ||
+            (ctrlOrCmd && key === 's') ||
+            (ctrlOrCmd && key === 'p') ||
+            (ctrlOrCmd && e.shiftKey && ['i', 'j', 'c', 'k'].includes(key)) ||
+            key === 'f12';
+
+        if (blocked) {
+            e.preventDefault();
+            e.stopPropagation();
+
+            const alertBox = document.getElementById('alert-box');
+            if (alertBox) {
+                alertBox.style.display = 'block';
+                clearTimeout(window.__shortcutAlertTimer);
+                window.__shortcutAlertTimer = setTimeout(() => {
+                    alertBox.style.display = 'none';
+                }, 2000);
+            }
+            return false;
+        }
+    }, true);
+
 </script>
 </body>
 </html>
